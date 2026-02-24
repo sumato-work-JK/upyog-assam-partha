@@ -32,6 +32,8 @@
     "dev:receipts": "cd packages/modules/receipts && yarn start",
     "dev:hrms": "cd packages/modules/hrms && yarn start",
     "dev:obpsv2": "cd packages/modules/obpsv2 && yarn start",
+    "dev:death": "cd packages/modules/death && yarn start",
+    "build:death": "cd packages/modules/death && yarn build", 
     "dev:engagement": "cd packages/modules/engagement && yarn start",
     "dev:bills": "cd packages/modules/bills && yarn start",
     "dev:noc": "cd packages/modules/noc && yarn start",
