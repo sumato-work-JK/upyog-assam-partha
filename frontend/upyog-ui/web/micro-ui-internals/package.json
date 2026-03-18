@@ -11,6 +11,7 @@
     "packages/modules/common",
     "packages/modules/hrms",
     "packages/modules/obpsv2",
+    "packages/modules/death",
     "packages/modules/noc"
   ],
   "license": "MIT",
@@ -32,6 +33,7 @@
     "dev:receipts": "cd packages/modules/receipts && yarn start",
     "dev:hrms": "cd packages/modules/hrms && yarn start",
     "dev:obpsv2": "cd packages/modules/obpsv2 && yarn start",
+    "dev:death": "cd packages/modules/death && yarn start",
     "dev:engagement": "cd packages/modules/engagement && yarn start",
     "dev:bills": "cd packages/modules/bills && yarn start",
     "dev:noc": "cd packages/modules/noc && yarn start",
@@ -44,6 +46,7 @@
     "buildD:receipts": "cd packages/modules/receipts && yarn build",
     "build:hrms": "cd packages/modules/hrms && yarn build",
     "build:obpsv2": "cd packages/modules/obpsv2 && yarn build",
+    "build:death": "cd packages/modules/death && yarn build",
     "build:noc": "cd packages/modules/noc && yarn build",
     "buildD:engagement": "cd packages/modules/engagement && yarn build",
     "buildD:bills": "cd packages/modules/bills && yarn build",

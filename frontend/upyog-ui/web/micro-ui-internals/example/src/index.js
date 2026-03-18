@@ -24,6 +24,7 @@ import { DigitUI } from "@upyog/digit-ui-module-core";
 // import { initCommonPTComponents } from "@upyog/digit-ui-module-commonpt";
 import { initBillsComponents, BillsModule } from "@upyog/digit-ui-module-bills";
 import { initOBPSV2Components } from "@nudmcdgnpm/upyog-ui-module-obpsv2";
+import { DeathModule, DeathLinks, initDeathComponents } from "@nudmcdgnpm/upyog-ui-module-death";
 
 // import {initCustomisationComponents} from "./customisations";
 
@@ -89,7 +90,8 @@ const enabledModules = [
   // "MT",
   // "PGRAI",
   // "TP",
-  "OBPSV2"
+  "OBPSV2",
+  "Death"
 ];
 
 const initTokens = (stateCode) => {
@@ -133,6 +135,8 @@ const initDigitUI = () => {
     HRMSModule,
     ReceiptsModule,
     BillsModule,
+    DeathModule,
+    DeathLinks
     // PTRModule,
     // PTRLinks,
     // ...PTRComponents,
@@ -174,6 +178,7 @@ const initDigitUI = () => {
   // initReportsComponents();
   // initOBPSComponents();
   initOBPSV2Components();
+  initDeathComponents();
   initEngagementComponents();
   initNOCComponents();
   // initWSComponents();
@@ -199,6 +204,10 @@ const initDigitUI = () => {
   initTokens(stateCode);
 
   const registry = window?.Digit.ComponentRegistryService.getRegistry();
+
+  // console.log(enabledModules)
+
+  // ReactDOM.render(<div>Hello</div>, document.getElementById("root"));
   ReactDOM.render(<DigitUI stateCode={stateCode} enabledModules={enabledModules} moduleReducers={moduleReducers} />, document.getElementById("root"));
 };
 

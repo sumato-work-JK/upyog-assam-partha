@@ -138,6 +138,13 @@ console.log("citizenServicesObjcitizenServicesObj",citizenServicesObj)
         Icon: <OBPSIcon />,
         onClick: () => history.push(citizenServicesObj?.props?.[0]?.navigationUrl.replace("/digit-ui/","/upyog-ui/")),
       },
+      {
+        name: t("DEATH-Registration"),
+        Icon: <OBPSIcon />,
+        onClick: () => {
+          history.push("/upyog-ui/citizen/death/temporary")
+        },
+      },
       
     ],
     styles: { display: "flex", flexWrap: "wrap", justifyContent: "flex-start", width: "100%" },

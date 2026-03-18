@@ -31,6 +31,7 @@ import {
 import { initReceiptsComponents, ReceiptsModule } from "@upyog/digit-ui-module-receipts";
 // import { initOBPSComponents } from "@upyog/digit-ui-module-obps";
 import { initOBPSV2Components } from "@nudmcdgnpm/upyog-ui-module-obpsv2";
+import { DeathModule ,DeathLinks, initDeathComponents } from "@nudmcdgnpm/upyog-ui-module-death";
 import { initNOCComponents } from "@upyog/digit-ui-module-noc";
 import { initEngagementComponents } from "@upyog/digit-ui-module-engagement";
 // import { initWSComponents } from "@upyog/digit-ui-module-ws";
@@ -95,7 +96,8 @@ const enabledModules = [
   // "MT",
   // "PGRAI",
   // "TP",
-  "OBPSV2"
+  "OBPSV2",
+  "Death"
 ];
 window.Digit.ComponentRegistryService.setupRegistry({
   ...paymentConfigs,
@@ -107,6 +109,8 @@ window.Digit.ComponentRegistryService.setupRegistry({
   // MCollectLinks,
   // MCollectModule,
   HRMSModule,
+  DeathModule,
+  DeathLinks,
   // TLModule,
   // TLLinks,
   ReceiptsModule,
@@ -148,6 +152,7 @@ initHRMSComponents();
 initReceiptsComponents();
 // initOBPSComponents();
 initOBPSV2Components();
+initDeathComponents();
 initNOCComponents();
 initEngagementComponents();
 // initWSComponents();
